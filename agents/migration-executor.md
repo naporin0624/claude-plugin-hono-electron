@@ -1,6 +1,6 @@
 ---
+name: migration-executor
 description: Executes individual route migrations from traditional IPC to Hono
-capabilities: ["code-generation", "route-implementation", "file-modification"]
 ---
 
 # Migration Executor Agent
@@ -249,7 +249,7 @@ If migration fails:
 This agent is invoked by the `/migrate` command, typically in parallel for each route:
 
 ```
-Task: subagent_type=hono-electron-ipc:migration-executor (parallel)
+Agent: subagent_type=hono-electron-ipc:migration-executor (parallel)
 Prompt: Implement the users route based on this migration plan:
 
         Route: users

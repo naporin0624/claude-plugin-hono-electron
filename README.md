@@ -16,14 +16,20 @@ A Claude Code plugin for implementing type-safe IPC communication in Electron ap
 ### From Marketplace
 
 ```bash
-/plugin marketplace add napochaan/hono-electron-ipc
-/plugin install hono-electron-ipc
+/plugin marketplace add naporin0624/claude-plugin-hono-electron
+/plugin install hono-electron-ipc@hono-electron-marketplace
+```
+
+On Claude Code 2.1.275 or later, you can add the marketplace and install in one step:
+
+```bash
+/plugin install hono-electron-ipc --marketplace naporin0624/claude-plugin-hono-electron
 ```
 
 ### Local Development
 
 ```bash
-claude --plugin-dir ./hono-electron-ipc
+claude --plugin-dir .
 ```
 
 ## Quick Start
@@ -187,6 +193,7 @@ This orchestrates a full migration from traditional IPC to Hono:
 |---------|-------------|
 | `/hono-electron-ipc:init` | Initialize Hono IPC architecture |
 | `/hono-electron-ipc:add-route [name]` | Add a basic route with validation |
+| `/hono-electron-ipc:check` | Validate the project against Hono Electron IPC patterns |
 | `/hono-electron-ipc:migrate` | Migrate existing IPC to Hono |
 
 ### Advanced Commands (CQRS + Reactive)

@@ -1,6 +1,6 @@
 ---
+name: route-planner
 description: Plans Hono route structure based on IPC analysis for migration
-capabilities: ["route-design", "restful-patterns", "service-interface-design"]
 ---
 
 # Route Planner Agent
@@ -256,7 +256,7 @@ Use for:
 This agent is invoked after `ipc-analyzer`:
 
 ```
-Task: subagent_type=hono-electron-ipc:route-planner
+Agent: subagent_type=hono-electron-ipc:route-planner
 Prompt: Based on the IPC analysis, design a Hono route structure.
         Include service interfaces and implementation checklist.
 
