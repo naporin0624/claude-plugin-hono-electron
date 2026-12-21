@@ -1,3 +1,9 @@
+---
+description: Create a CQRS service with Observable queries and ResultAsync commands
+argument-hint: "<service-name>"
+allowed-tools: Read, Write, Edit, Glob, Grep
+---
+
 # Create New CQRS Service
 
 Create a new service following the CQRS (Command Query Responsibility Segregation) pattern.

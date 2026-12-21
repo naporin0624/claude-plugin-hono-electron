@@ -1,6 +1,6 @@
 ---
+name: ipc-analyzer
 description: Analyzes existing ipcMain/ipcRenderer usage in Electron codebase for migration to Hono IPC
-capabilities: ["ipc-analysis", "pattern-detection", "dependency-mapping"]
 ---
 
 # IPC Analyzer Agent
@@ -141,7 +141,7 @@ Group handlers into routes based on:
 This agent is typically invoked by the `/migrate` command:
 
 ```
-Task: subagent_type=hono-electron-ipc:ipc-analyzer
+Agent: subagent_type=hono-electron-ipc:ipc-analyzer
 Prompt: Analyze all IPC handlers and invocations in this Electron codebase.
         Produce a structured report for migration planning.
 ```

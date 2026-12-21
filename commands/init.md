@@ -1,7 +1,7 @@
 ---
 description: Set up Hono-based type-safe IPC architecture for Electron
-argument-hint: [--src-dir=src]
-allowed-tools: Read, Write, Glob, Grep, Bash(npm:*), Bash(pnpm:*)
+argument-hint: "[--src-dir=src]"
+allowed-tools: Read, Write, Glob, Grep, Bash(npm:*), Bash(pnpm:*), Bash(yarn:*)
 ---
 
 # Initialize Hono Electron IPC Architecture

@@ -1,6 +1,6 @@
 ---
 description: Validate project against Hono Electron IPC architecture patterns
-argument-hint: [--fix] [--focus=<category>]
+argument-hint: "[--fix] [--focus=<category>]"
 allowed-tools: Read, Glob, Grep
 ---
 

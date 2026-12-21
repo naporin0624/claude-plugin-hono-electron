@@ -1,3 +1,9 @@
+---
+description: Create a type-safe Hono IPC route with CQRS service integration
+argument-hint: "<resource-name>"
+allowed-tools: Read, Write, Edit, Glob, Grep
+---
+
 # Create New Hono Route
 
 Create a new type-safe Hono route for Electron IPC communication.

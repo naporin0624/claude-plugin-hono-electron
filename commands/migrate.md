@@ -1,7 +1,7 @@
 ---
 description: Migrate existing ipcRenderer calls to Hono-based IPC
-argument-hint: [--generate-interfaces] [--dry-run]
-allowed-tools: Read, Write, Edit, Glob, Grep, Task
+argument-hint: "[--generate-interfaces] [--dry-run]"
+allowed-tools: Read, Write, Edit, Glob, Grep, Agent
 ---
 
 # Migrate to Hono Electron IPC
@@ -51,7 +51,7 @@ This command orchestrates multiple subagents to perform a comprehensive migratio
 Use the `ipc-analyzer` agent to find all existing IPC usage:
 
 ```
-Task: subagent_type=hono-electron-ipc:ipc-analyzer
+Agent: subagent_type=hono-electron-ipc:ipc-analyzer
 Prompt: Analyze all ipcMain.handle and ipcRenderer.invoke calls in this codebase.
         Return a structured report of all IPC channels, their parameters, and return types.
 ```
@@ -67,7 +67,7 @@ The analyzer will find:
 Use the `route-planner` agent to design the migration:
 
 ```
-Task: subagent_type=hono-electron-ipc:route-planner
+Agent: subagent_type=hono-electron-ipc:route-planner
 Prompt: Based on the IPC analysis, design a Hono route structure.
         Group related handlers into routes.
         Design RESTful URL patterns.
@@ -84,7 +84,7 @@ The planner will produce:
 Use the `migration-executor` agent for each route (in parallel):
 
 ```
-Task: subagent_type=hono-electron-ipc:migration-executor (parallel)
+Agent: subagent_type=hono-electron-ipc:migration-executor (parallel)
 Prompt: Implement the {route-name} route based on the migration plan.
         Create route file with Hono handlers.
         Migrate handler logic.

@@ -1,3 +1,9 @@
+---
+description: Create a Jotai hybrid atom with IPC stream subscription and HTTP fallback
+argument-hint: "<atom-name>"
+allowed-tools: Read, Write, Edit, Glob, Grep
+---
+
 # Create New Hybrid Atom
 
 Create a new Jotai hybrid atom with IPC stream subscription and HTTP fallback.

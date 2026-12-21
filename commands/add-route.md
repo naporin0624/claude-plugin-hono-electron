@@ -1,6 +1,6 @@
 ---
 description: Add a new Hono IPC route with Zod validation
-argument-hint: <route-name>
+argument-hint: "<route-name>"
 allowed-tools: Read, Write, Edit, Glob, Grep
 ---
 
